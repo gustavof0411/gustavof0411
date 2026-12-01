@@ -1,3 +1,1 @@
-# Olá, me chamo Gustavo Silva
-
-### Curto aprender e solucionar problemas 😁
+# Hi, I'm Gustavo
